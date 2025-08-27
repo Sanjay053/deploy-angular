@@ -9,5 +9,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'deploy-mock';
+  title = 'Sanjay First Demo Deploy';
 }
